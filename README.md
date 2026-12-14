@@ -6,9 +6,11 @@ Dashboard Screenshots
 
 
 Page 1: Sales Overview (Dashboard)
+![Sales Overview](dashboard.png)
 
 
 Page 2: City Sales & Delivery Speed (Operations & Geo)
+![Sales Overview](dashboard2.png)
 
 
 Main Numbers
